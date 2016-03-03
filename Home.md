@@ -1,0 +1,1 @@
+FSC is a social media information collection and annotation tool it is currently in a pre-Alpha release state it will reach Alpha release by the 10th of March 2016.
