@@ -22,3 +22,20 @@ This should apply for any OS.
 ```
  pip3 install pypubsub
 ```
+
+
+###Step Three
+
+[Download the repository](https://github.com/ptravers/fsc/archive/master.zip)
+
+###Step Four
+
+unzip the program/repository in your directory of choice
+
+###Step Five
+
+go to the second fsc file where you should see the file ``__main__.py``
+
+Depending on operating system and set up you should be able to double click this file to run it.
+
+If you are on windows right click and select open with>browse>Python34>python.exe
