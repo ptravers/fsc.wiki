@@ -10,6 +10,8 @@ window is in the standard default subscriber set to None. This is because the ap
 
 In order for the system to be able to run it the subscriber must be named ``<some name>Subscriber.py`` with a class of the same name inside.
 
+For example ``TwitterSubscriber.py``
+
 ```
 class TwitterSubscriber:
 	def __init__(self, msg_type, topic_name, window=None):
