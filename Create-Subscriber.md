@@ -8,7 +8,7 @@ The search term will normally be what is used to determine the topic name that t
 
 window is in the standard default subscriber set to None. This is because the application should be able to be run without a gui. When passed a value this will be of the form of a fscTab class. Which the subscriber can alter as it sees fit.
 
-In order for the system to be able to run it the subscriber must be named <some name>Subscriber.py with a class of the same name inside.
+In order for the system to be able to run it the subscriber must be named ``<some name>Subscriber.py`` with a class of the same name inside.
 
 ```
 class TwitterSubscriber:
