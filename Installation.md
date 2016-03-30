@@ -28,6 +28,8 @@ This should apply for any OS.
 
 [Download the repository](https://github.com/ptravers/fsc/archive/master.zip)
 
+You should now be able to run the application by double clicking the zip file if this fails please continue with the following steps.
+
 ###Step Four
 
 unzip the program/repository in your directory of choice
