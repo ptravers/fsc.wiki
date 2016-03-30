@@ -1,3 +1,10 @@
+Every subscriber must import as so:
+
+```
+from pypubsub import pub
+```
+
+
 A subscriber must be a python file saved in the subscriber subdirectory of the application. 
 
 The subscriber should take the following as input message type, search term and window as below.
