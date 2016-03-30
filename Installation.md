@@ -22,7 +22,3 @@ This should apply for any OS.
 ```
  pip3 install pypubsub
 ```
-
-##Run Application
-
-Instructions forth coming.
