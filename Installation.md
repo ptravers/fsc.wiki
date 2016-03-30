@@ -1,5 +1,3 @@
-##Installation
-
 ###Step One
 
 ####Linux/OSX
