@@ -35,3 +35,9 @@ In the new tab you can see the social media data to be annotated node here repre
 Below is an example tweet that has been labelled by a social scientist
 
 ![](https://i.imgur.com/jbnZAmdg.png)
+
+###Running the application without a UI
+
+To run the application without the UI you must run the following command in a terminal
+
+(forthcoming)
